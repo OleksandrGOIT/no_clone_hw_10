@@ -1,12 +1,11 @@
-    1  git clone https://github.com/AndrewBondarev/HW_10.git
+    1 
     2  git config --global user.name "andrew"
     3  git config --global user.email "andrew@gmail.com"
     4  clear
     5  touch main_test.txt
     6  git add .
     7  git commit -m "main_test.txt is added"
-    8  git push origin main
-    9  git clone https://github.com/AndrewBondarev/HW_10.git  
+    8  git push origin main 
    10  cd HW_10
    11  touch text_ignore.txt
    12  nano .gitignore
